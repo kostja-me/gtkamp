@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	cargo build --release
+
+override_dh_auto_install:
+	install -D -m755 target/release/gtkamp debian/gtkamp/usr/bin/gtkamp
+	install -D -m644 gtkamp.desktop debian/gtkamp/usr/share/applications/gtkamp.desktop
+
+override_dh_auto_clean:
+	cargo clean

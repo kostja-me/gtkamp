@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=GTK Amp
+Comment=A Winamp clone for Linux built with GTK and Rust
+Exec=gtkamp
+Icon=gtkamp
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Player;
+MimeType=audio/mpeg;audio/ogg;audio/x-vorbis+ogg;
+StartupNotify=true

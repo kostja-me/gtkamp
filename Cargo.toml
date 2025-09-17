@@ -1,0 +1,12 @@
+[package]
+name = "gtkamp"
+version = "0.1.0"
+edition = "2021"
+description = "A Winamp clone for Linux built with GTK and Rust"
+license = "MIT"
+
+[dependencies]
+gtk = { version = "0.9", package = "gtk4" }
+glib = "0.19"
+gio = "0.19"
+rodio = "0.17"

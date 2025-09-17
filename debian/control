@@ -1,0 +1,18 @@
+Source: gtkamp
+Section: sound
+Priority: optional
+Maintainer: GTK Amp Team <dev@gtkamp.org>
+Build-Depends: debhelper-compat (= 13), cargo, rustc, libgtk-4-dev, libgstreamer1.0-dev, libgstreamer-plugins-base1.0-dev, libasound2-dev
+Standards-Version: 4.6.2
+Homepage: https://github.com/gtkamp/gtkamp
+Vcs-Git: https://github.com/gtkamp/gtkamp.git
+Vcs-Browser: https://github.com/gtkamp/gtkamp
+
+Package: gtkamp
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libgtk-4-1, gstreamer1.0-plugins-good, gstreamer1.0-plugins-base, libasound2
+Description: A Winamp clone for Linux built with GTK and Rust
+ GTK Amp is a modern audio player for Linux that provides a simple
+ interface for playing MP3 and OGG audio files. Built with Rust and
+ GTK 4, it offers a clean and responsive user experience with playlist
+ management and basic playback controls.

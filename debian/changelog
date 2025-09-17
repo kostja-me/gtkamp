@@ -1,0 +1,8 @@
+gtkamp (0.1.0-1) unstable; urgency=medium
+
+  * Initial release of GTK Amp
+  * Basic audio playback for MP3 and OGG files
+  * Playlist management functionality
+  * GTK 4 user interface
+
+ -- GTK Amp Team <dev@gtkamp.org>  Tue, 17 Sep 2024 12:00:00 +0000
